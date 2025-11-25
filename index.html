@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toolizy - Professional Online Tools</title>
+    <meta name="description" content="Over 100+ free online tools for developers, writers, and designers. Text tools, converters, calculators, and more.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-layer-group"></i></div>
+                <span class="logo-text">Toolizy</span>
+            </a>
+            
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active" data-i18n="home">Home</a>
+                <a href="blog.html" class="nav-link" data-i18n="blog">Blog</a>
+                <a href="#about" class="nav-link" data-i18n="about">About</a>
+                <a href="#contact" class="nav-link" data-i18n="contact">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="langToggle" class="lang-btn">
+                    <span class="lang-code">AR</span>
+                </button>
+                <button id="mobileMenuToggle" class="icon-btn mobile-only">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 data-i18n="heroTitle">Professional Tools for Everyone</h1>
+            <p data-i18n="heroDesc">Over 100+ free online tools to boost your productivity. Text tools, converters, generators, and more.</p>
+            
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search for tools..." data-i18n-placeholder="searchPlaceholder">
+            </div>
+            
+            <div class="categories-scroll">
+                <div class="categories-wrapper" id="categoryFilters">
+                    <button class="filter-btn active" data-category="all" data-i18n="allTools">All Tools</button>
+                    <button class="filter-btn" data-category="text" data-i18n="textTools">Text Tools</button>
+                    <button class="filter-btn" data-category="image" data-i18n="imageTools">Image Tools</button>
+                    <button class="filter-btn" data-category="converter" data-i18n="converters">Converters</button>
+                    <button class="filter-btn" data-category="generator" data-i18n="generators">Generators</button>
+                    <button class="filter-btn" data-category="calculator" data-i18n="calculators">Calculators</button>
+                    <button class="filter-btn" data-category="web" data-i18n="webTools">Web Tools</button>
+                    <button class="filter-btn" data-category="security" data-i18n="security">Security</button>
+                    <button class="filter-btn" data-category="social" data-i18n="social">Social</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Grid -->
+    <main class="container main-content">
+        <div id="toolsGrid" class="tools-grid">
+            <!-- Tools will be injected here by JS -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon"><i class="fas fa-layer-group"></i></div>
+                        <span class="logo-text">Toolizy</span>
+                    </div>
+                    <p data-i18n="footerDesc">Your one-stop destination for professional online tools.</p>
+                </div>
+                <div class="footer-links">
+                    <h3 data-i18n="quickLinks">Quick Links</h3>
+                    <a href="index.html" data-i18n="home">Home</a>
+                    <a href="blog.html" data-i18n="blog">Blog</a>
+                    <a href="#privacy" data-i18n="privacy">Privacy Policy</a>
+                    <a href="#terms" data-i18n="terms">Terms of Use</a>
+                </div>
+                <div class="footer-social">
+                    <h3 data-i18n="followUs">Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Toolizy. All rights reserved. | Created by <a href="#" class="author-link">Dr.adam</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/tools-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

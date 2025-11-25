@@ -1,0 +1,15 @@
+# System Files
+.DS_Store
+Thumbs.db
+.gemini/
+
+# Node Modules
+node_modules/
+
+# Backup Files
+*.xml
+*.bak
+
+# Documentation (Optional - keep if you want them in repo)
+تقرير_الإصلاح.md
+دليل_التحديثات.md
